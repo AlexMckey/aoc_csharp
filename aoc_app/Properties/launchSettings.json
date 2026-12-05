@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "2024 Day 01": {
+      "commandName": "Project",
+      "commandLineArgs": "2024 1",
+      "dotnetRunMessages": true
+    },
+    "2024 Year": {
+      "commandName": "Project",
+      "commandLineArgs": "2024",
+      "dotnetRunMessages": true
+    }
+  }
+}

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="aoc_app/aoc_app.csproj" />
+  <Project Path="mckey-lib.Tests/mckey-lib.Tests.csproj" />
+  <Project Path="mckey-lib/mckey-lib.csproj" />
+  <Project Path="mckey-lib.AoCParser.Gen/mckey-lib.AoCParser.Gen.csproj" />
+</Solution>
