@@ -28,10 +28,8 @@ public sealed class Day01() : DayOf2026<Data>(1, "Dusty Shed")
     public override IReadOnlyList<SampleTest> Tests =>
     [
         new(
-            "Simple sample",
-            "57\n57\n55\n57\n76\n78\n57\n45\n43\n78\n43\n76\n43\n78\n57\n45\n57\n76\n43\n43\n76",
-            ExpectedPart1: 186276,
-            ExpectedPart2: 193050)
+            "Simple sample", "57\n57\n55\n57\n76\n78\n57\n45\n43\n78\n43\n76\n43\n78\n57\n45\n57\n76\n43\n43\n76",
+            ExpectedPart1: 186276, ExpectedPart2: 193050)
     ];
     
     public override ExpectedResult Expected => new(145344468, 11290448);
