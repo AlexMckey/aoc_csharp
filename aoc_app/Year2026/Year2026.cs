@@ -21,6 +21,7 @@ public static class YearRegistry
         new Day06.Day06(),
         new Day07.Day07(),
         new Day08.Day08(),
+        new Day09.Day09(),
     ];
 
     public static void Run() => YearRunner.Run(2026, AllDays);

@@ -10,6 +10,11 @@
       "commandName": "Project",
       "commandLineArgs": "2024",
       "dotnetRunMessages": true
+    },
+    "2026 Day 09": {
+      "commandName": "Project",
+      "commandLineArgs": "2026 9",
+      "dotnetRunMessages": true
     }
   }
 }

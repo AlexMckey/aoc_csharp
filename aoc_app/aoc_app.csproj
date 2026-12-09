@@ -12,6 +12,17 @@
     <CompilerGeneratedFilesOutputPath>$(BaseIntermediateOutputPath)generated</CompilerGeneratedFilesOutputPath>
   </PropertyGroup>
 
+  <!-- Day09/ has its own project so `dotnet run` from that folder works.
+       Keep its build output out of this project's compile glob. -->
+  <ItemGroup>
+    <Compile Remove="Year2026\Day09\obj\**" />
+    <Compile Remove="Year2026\Day09\bin\**" />
+    <None Remove="Year2026\Day09\obj\**" />
+    <None Remove="Year2026\Day09\bin\**" />
+    <Content Remove="Year2026\Day09\obj\**" />
+    <Content Remove="Year2026\Day09\bin\**" />
+  </ItemGroup>
+
   <ItemGroup>
     <ProjectReference Include="..\mckey-lib\mckey-lib.csproj" />
     <ProjectReference Include="..\mckey-lib.AoCParser.Gen\mckey-lib.AoCParser.Gen.csproj"

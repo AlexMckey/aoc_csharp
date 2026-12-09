@@ -1,6 +1,7 @@
-using AocApp.Year2024;
 using McKeyLib.Puzzle;
 using McKeyLib.Puzzle.Runner;
+using Year2024Registry = AocApp.Year2024.YearRegistry;
+using Year2026Registry = AocApp.Year2026.YearRegistry;
 
 namespace AocApp;
 
@@ -20,7 +21,11 @@ public static class Program
 {
     private const int DefaultYear = 2024;
 
-    private static IReadOnlyList<Day> AllDays() => YearRegistry.AllDays;
+    private static IReadOnlyList<Day> AllDays() =>
+    [
+        ..Year2024Registry.AllDays,
+        ..Year2026Registry.AllDays,
+    ];
 
     public static int Main(string[] args)
     {
