@@ -31,7 +31,6 @@ public sealed class Day05() : DayOf2026<Data>(5, "Rhythmic Factory")
 {
     public override Data Parse(string input) => input.Parse<Data>();
 
-    /// <summary>Scala <c>eval</c>.</summary>
     public static int Eval(int v, Key k) => k switch
     {
         Dig(var d) => v == 0 ? d : v * 10 + d,
